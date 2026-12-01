@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01 18:37",
- "total": 640,
+ "updated": "2026-12-02 05:37",
+ "total": 611,
  "notices": [
   {
    "id": "307441",
@@ -43,62 +43,6 @@
    "kind": "신입+경력",
    "hire": "비정규직",
    "people": 565
-  },
-  {
-   "id": "306974",
-   "source": "alio",
-   "group": "공공기관",
-   "inst": "국민건강보험공단 일산병원",
-   "title": "2027년도 상반기 수련생(체험형 청년인턴) 모집공고",
-   "start": "2026-11-17",
-   "end": "2026-12-01",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=306974",
-   "src": "https://nhimc.recruiter.co.kr",
-   "kind": "신입",
-   "hire": "청년인턴(체험형)",
-   "people": 22
-  },
-  {
-   "id": "306973",
-   "source": "alio",
-   "group": "공공기관",
-   "inst": "국민건강보험공단 일산병원",
-   "title": "2026년 11월 기간제근로자 모집공고(간호직, 보건직, 사무직, 기능직)",
-   "start": "2026-11-17",
-   "end": "2026-12-01",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=306973",
-   "src": "https://nhimc.recruiter.co.kr",
-   "kind": "신입+경력",
-   "hire": "비정규직",
-   "people": 18
-  },
-  {
-   "id": "306972",
-   "source": "alio",
-   "group": "공공기관",
-   "inst": "국민건강보험공단 일산병원",
-   "title": "2027년 상반기 정규직(보건직-치과위생사) 모집공고",
-   "start": "2026-11-17",
-   "end": "2026-12-01",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=306972",
-   "src": "https://nhimc.recruiter.co.kr/appsite/company/index",
-   "kind": "경력",
-   "hire": "정규직",
-   "people": 1
-  },
-  {
-   "id": "306873",
-   "source": "alio",
-   "group": "공공기관",
-   "inst": "국민건강보험공단 일산병원",
-   "title": "2026년 11월 업무지원직 모집공고(사무직, 기능직)",
-   "start": "2026-11-17",
-   "end": "2026-12-01",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=306873",
-   "src": "https://nhimc.recruiter.co.kr/appsite/company/index",
-   "kind": "신입",
-   "hire": "무기계약직",
-   "people": 18
   },
   {
    "id": "306826",
