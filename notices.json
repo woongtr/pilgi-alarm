@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-03 01:28",
- "total": 622,
+ "updated": "2026-12-03 10:47",
+ "total": 633,
  "notices": [
+  {
+   "id": "307751",
+   "source": "alio",
+   "group": "공공기관",
+   "inst": "코레일테크(주)",
+   "title": "부전마산BTL사업소 현장기간제 사원 채용 공고",
+   "start": "2026-12-03",
+   "end": "2026-12-17",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307751",
+   "src": "https://recruit.korailtech.com",
+   "kind": "신입+경력",
+   "hire": "비정규직",
+   "people": 38
+  },
   {
    "id": "307441",
    "source": "alio",
