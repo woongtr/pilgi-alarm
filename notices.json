@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-11 02:51",
- "total": 550,
+ "updated": "2026-12-11 19:40",
+ "total": 562,
  "notices": [
+  {
+   "id": "308021",
+   "source": "alio",
+   "group": "공공기관",
+   "inst": "한국철도공사",
+   "title": "한국철도공사 부산경남본부 2027년 기간제근로자(운전담당원) 채용공고",
+   "start": "2026-12-11",
+   "end": "2026-12-25",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308021",
+   "src": "https://info.korail.com",
+   "kind": "경력",
+   "hire": "비정규직",
+   "people": 5
+  },
+  {
+   "id": "308020",
+   "source": "alio",
+   "group": "공공기관",
+   "inst": "한국철도공사",
+   "title": "한국철도공사 광주본부 2027년 기간제근로자(운전담당원) 채용공고",
+   "start": "2026-12-11",
+   "end": "2026-12-25",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308020",
+   "src": "https://info.korail.com",
+   "kind": "경력",
+   "hire": "비정규직",
+   "people": 2
+  },
+  {
+   "id": "307982",
+   "source": "alio",
+   "group": "공공기관",
+   "inst": "국민건강보험공단 일산병원",
+   "title": "2026년도 의사직(전문계약직) 채용 공고",
+   "start": "2026-12-11",
+   "end": "2026-12-25",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307982",
+   "src": "https://nhimc.recruiter.co.kr/career/home",
+   "kind": "경력",
+   "hire": "비정규직",
+   "people": 3
+  },
   {
    "id": "307978",
    "source": "alio",
