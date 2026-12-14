@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-14 02:10",
- "total": 504,
+ "updated": "2026-12-14 18:13",
+ "total": 530,
  "notices": [
+  {
+   "id": "308067",
+   "source": "alio",
+   "group": "공공기관",
+   "inst": "한국가스공사",
+   "title": "계약직 근로자(육아휴직 대체인력) 채용공고",
+   "start": "2026-12-14",
+   "end": "2026-12-28",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308067",
+   "src": "https://www.kogas.or.kr",
+   "kind": "경력",
+   "hire": "비정규직",
+   "people": 1
+  },
   {
    "id": "308021",
    "source": "alio",
