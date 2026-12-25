@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 18:40",
- "total": 495,
+ "updated": "2026-12-25 09:56",
+ "total": 469,
  "notices": [
   {
    "id": "308187",
@@ -127,20 +127,6 @@
    "kind": "경력",
    "hire": "비정규직",
    "people": 3
-  },
-  {
-   "id": "307978",
-   "source": "alio",
-   "group": "공공기관",
-   "inst": "코레일네트웍스(주)",
-   "title": "코레일네트웍스㈜ 2027년 상반기 공개채용",
-   "start": "2026-12-09",
-   "end": "2026-12-23",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307978",
-   "src": "https://korailnetworks.recruiter.co.kr",
-   "kind": "신입",
-   "hire": "무기계약직,비정규직,청년인턴(체험형)",
-   "people": 168
   },
   {
    "id": "306826",
