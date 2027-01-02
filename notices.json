@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-31 10:23",
- "total": 487,
+ "updated": "2027-01-02 10:44",
+ "total": 380,
  "notices": [
+  {
+   "id": "308576",
+   "source": "alio",
+   "group": "공공기관",
+   "inst": "코레일유통(주)",
+   "title": "코레일유통(주) 전문직(변호사 및 노무사) 사원 채용공고",
+   "start": "2026-12-31",
+   "end": "2027-01-14",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308576",
+   "src": "https://www.korailretail.com/",
+   "kind": "신입+경력",
+   "hire": "비정규직",
+   "people": 2
+  },
   {
    "id": "308187",
    "source": "alio",
